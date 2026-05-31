@@ -1,0 +1,27 @@
+identity:
+  first_name: "Your"
+  last_name: "Name"
+  email: "you@example.com"
+  phone: "+1 555 000 0000"
+  location: "San Francisco, CA"
+
+links:
+  linkedin: "https://www.linkedin.com/in/your-profile"
+  github: "https://github.com/your-handle"
+  portfolio: "https://your-site.example"
+
+work_authorization:
+  authorized_us: true
+  requires_sponsorship: false
+
+experience:
+  python_years: 5
+  ml_years: 4
+  llm_years: 2
+
+preferences:
+  desired_salary: "150000"
+  remote: true
+
+eeoc:
+  auto_answer: false

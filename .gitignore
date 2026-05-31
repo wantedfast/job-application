@@ -1,0 +1,8 @@
+.env
+src/job_apply_agent/local_config.py
+outputs/
+data/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.log

@@ -1,0 +1,8 @@
+common:
+  "Are you legally authorized to work in the United States?": "Yes"
+  "Will you now or in the future require sponsorship?": "No"
+  "How many years of Python experience do you have?": "5"
+  "What is your desired salary?": "150000"
+
+sensitive:
+  eeoc_auto_answer: false
